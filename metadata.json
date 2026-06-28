@@ -1,0 +1,6 @@
+{
+  "name": "Questmaster",
+  "description": "An AI-powered Minecraft-themed productivity companion. Questmaster divides tasks into blocky microsteps, dynamically tracks streak scores, blocks distractions with Redstone focus modes, and features real-time voice guidance.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
